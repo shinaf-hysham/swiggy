@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>SWIGGY</title>
+  <style>
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: <weight>; */
+  font-style: normal;
+  /* font-variation-settings: "wdth" 100; */
+      margin: 0px;
+    }
+
+
+    .navbar {
+      justify-content: space-between;
+      display: flex;
+      top: 0;
+      overflow: hidden;
+      background-color: white;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      position: fixed;
+      width: 100%;
+      z-index: 1;
+    }
+
+
+    .imglogo {
+      list-style-type: none;
+      transition: transform 2s cubic-bezier(0,.61,.69,.28);
+
+    }
+
+    .imglogo:hover{
+      transform: rotate(360deg);
+    }
+
+    .otherbtn {
+      margin-left: 6%;
+    }
+
+    .otherbtn2 {
+      margin-right: 10%;
+    }
+
+    .otherbtn2>ul {
+      list-style-type: none;
+
+    }
+
+    li {
+      float: left;
+    }
+
+
+    li>a {
+      color: black;
+      text-decoration: none;
+      text-align: center;
+      padding: 18px 20px;
+      display: block;
+      margin: left;
+    }
+
+    .b {
+      padding: 3px;
+      color: darkorange;
+      font-size: 10px;
+    }
+
+
+
+    .main {
+      margin-left: 10%;
+      margin-right: 10%;
+      background-color: white;
+
+    }
+
+    .innermain>img {
+      width: 150px;
+      height: auto;
+
+    }
+
+    .leftarrow {
+      background-color: rgb(173, 190, 190);
+      border-radius: 50px;
+      height: 30px;
+    }
+
+    .rightarrow {
+      border-radius: 30px;
+      background-color: rgb(173, 190, 190);
+      height: 30px;
+    }
+
+
+    .parentcard{
+      display: flex;
+    }
+
+
+    .maincontainer {
+      height: 180px;
+      background-image: url('https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2024/12/9/f0a1fd7d-8a00-4f43-9e82-a7db7720eb96_369089.JPG');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      font-family: sans-serif;
+      color: white;
+      border-radius: 10px;
+    }
+
+
+    .text-bottom1 {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      text-align: left;
+      font-weight: bold;
+      font-size: 20px;
+      
+      padding-left: 8px;
+      ;
+    }
+
+    .gradient-overlay {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 40%;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    }
+
+    .headingmargin {
+      margin: 0;
+      color: black;
+    }
+
+    .contentcard {
+      margin-top: 16px;
+      padding: 8px;
+    }
+
+    .card {
+      width: 280px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 20px;
+      margin-right: 12px;
+      padding: 10px;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      /* Slight zoom */
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+
+    .maincontainer1{
+      height: 180px;
+      background-image: url('https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/c80d264b1ddbaa9ac91b0d6ac9423663');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      font-family: sans-serif;
+      color: white;
+      border-radius: 10px;
+    }
+
+    .maincontainer2{
+      height: 180px;
+      background-image: url('https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/zal9elpswqhxfmpgja8n');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      font-family: sans-serif;
+      color: white;
+      border-radius: 10px;
+    }
+
+
+    .maincontainer3{
+      height: 180px;
+      background-image: url('https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/ofmr0sceofnfo8szbfia');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      font-family: sans-serif;
+      color: white;
+      border-radius: 10px;
+    }
+
+
+    .filterbtn{
+      border-radius: 20px;
+      padding: 10px;
+      width: 80px;
+      border: 1px solid rgb(131, 124, 124);
+      margin-right: 5px;
+      background-color: white;
+    }
+  
+
+    
+    .sortbtn{
+      border-radius: 20px;
+      background-color: white;
+      padding: 10px;
+      width: 90px;
+      border: 1px solid rgb(131, 124, 124);
+      margin-right: 5px;
+    }
+
+
+    
+    .fastbtn{
+      border-radius: 20px;
+      background-color: white;
+      padding: 10px;
+      width: 120px;
+      border: 1px solid rgb(131, 124, 124);
+      margin-right: 5px;
+    }
+
+
+    
+    .newbtn{
+      border-radius: 20px;
+      padding: 10px;
+      background-color: white;
+      width: 140px;
+      border: 1px solid rgb(131, 124, 124);
+      margin-right: 5px;
+    }
+
+
+    
+    .ratingbtn{
+      border-radius: 20px;
+      padding: 10px;
+      background-color: white;
+      width: 120px;
+      border: 1px solid rgb(131, 124, 124);
+      margin-right: 5px;
+    }
+
+
+    
+    .purebtn{
+      border-radius: 20px;
+      background-color: white;
+      padding: 10px;
+      width: 80px;
+      border: 1px solid rgb(131, 124, 124);
+      margin-right: 5px;
+    }
+
+
+    
+    .offerbtn{
+      border-radius: 20px;
+      background-color: white;
+      padding: 10px;
+      width: 80px;
+      border: 1px solid rgb(131, 124, 124);
+      margin-right: 5px;
+    }
+
+
+    
+    .rsbtn{
+      border-radius: 20px;
+      padding: 10px;
+      background-color: white;
+      width: 120px;
+      border: 1px solid rgb(131, 124, 124);
+      margin-right: 5px;
+    }
+
+
+    
+    .lessbtn{
+      border-radius: 20px;
+      padding: 10px;
+      width: 130px;
+      background-color: white;
+      border: 1px solid rgb(131, 124, 124);
+    }
+
+
+
+.maincontainer4{
+      height: 180px;
+      background-image: url('https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/f780ed3e2723fa5e0c72b0552962fca7');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      font-family: sans-serif;
+      color: white;
+      border-radius: 10px;
+    }
+
+
+    .maincontainer5{
+      height: 180px;
+      background-image: url('https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/ih8zsuedoykaxzlzan9t');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      font-family: sans-serif;
+      color: white;
+      border-radius: 10px;
+    }
+
+
+    .maincontainer6{
+      height: 180px;
+      background-image: url('https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/3c3c42ece418605a1396fac8983aabd8');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      font-family: sans-serif;
+      color: white;
+      border-radius: 10px;
+    }
+
+    .parentcard1{
+      margin-top: 12px;
+      display: flex;
+    }
+
+
+
+
+
+  </style>
+</head>
+
+<body>
+  <!-- div navbar starting -->
+  <div class="navbar">
+
+    <div class="otherbtn">
+
+
+      <ul>
+        <li style="display: flex;"><img class="imglogo" src ="images/logo.jpg" alt="adver" width="50px" height="50px" /><a><b><u>Other
+              </u>&#11167;</b></a></li>
+      </ul>
+    </div>
+
+
+    <div class="otherbtn2">
+      <ul>
+        <li><a href="https://www.swiggy.com/corporate/"><b>&#127828 Swiggy Corporate</b></a></li>
+        <li><a href="https://www.swiggy.com/search"><b>&#8375 Search</b></a></li>
+        <li><a href="https://www.swiggy.com/offers-near-me"><b>&#127868 Offers<sup class="b">NEW</sup></b></a></li>
+        <li><a href="https://www.swiggy.com/support"><b>&#127760 Help</b></a></li>
+        <li><a href="https://www.swiggy.com/auth"><b>&#127820 Sign In</b></a></li>
+        <li><a href="https://www.swiggy.com/checkout"><b>&#128092 Cart</b></a></li>
+      </ul>
+    </div>
+
+  </div>
+  <!-- div navbar ending -->
+
+  <!-- div main starting  -->
+  <div class="main" style="margin-top: 120px;">
+
+    <div class="innermain">
+      <div style="display: flex;justify-content: space-between;">
+        <div>
+          <h1 style="font-size: 20px;">What's on your mind?</h1>
+        </div>
+        <div>
+          <button class="leftarrow">&#129028;</button>
+          <button class="rightarrow">&#129030;</button>
+        </div>
+      </div>
+      <img
+        src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_288,h_360/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/2/f1263395-5d4a-4775-95dc-80ab6f3bbd89_shawarma.png">
+      <img
+        src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_288,h_360/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/2/8f508de7-e0ac-4ba8-b54d-def9db98959e_Shake.png">
+      <img
+        src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_288,h_360/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/2/6ef07bda-b707-48ea-9b14-2594071593d1_Biryani.png">
+      <img
+        src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_288,h_360/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/2/6ef07bda-b707-48ea-9b14-2594071593d1_Orange%20juice.png">
+      <img
+        src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_288,h_360/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/2/6ef07bda-b707-48ea-9b14-2594071593d1_Pizzas.png">
+      <img
+        src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_288,h_360/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/1/24/897bc750-6b57-4e7d-9365-87c1ab2c6d7e_Chinese2.png">
+      <img
+        src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_288,h_360/MERCHANDISING_BANNERS/IMAGES/MERCH/2024/7/2/8f508de7-e0ac-4ba8-b54d-def9db98959e_Salad-1.png">
+
+    </div>
+    
+    <div style="display: flex; justify-content: space-between;">
+      <div>
+    <h3 style="margin-top: 80px;"><b>Top restaurant chains in Malappuram</b></h3>
+    </div>
+    <div style="margin-top: 80px;">
+          <button class="leftarrow">&#129028;</button>
+          <button class="rightarrow">&#129030;</button>
+      </div>   
+          </div>
+  <div class="parentcard">
+    <div class="card">
+      <a href="innerindex.html">
+      <div class="maincontainer">
+
+        <div class="gradient-overlay"></div>
+        <div class="text-bottom1">ITEMS AT ₹59</div>
+
+      </div>
+
+      <div class="contentcard">
+        <h3 class="headingmargin">KFC</h3>
+        <h5 class="headingmargin">&#9733 4.3.20-25 mins<h5>
+            <p style="margin-top: -20px;color: black;">Burgers, Fast Food, Rolls & Wraps<br />
+              Perintalmanna Locality</p>
+            </a>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <div class="maincontainer1">
+
+        <div class="gradient-overlay"></div>
+        <div class="text-bottom1">ITEMS AT ₹169</div>
+
+      </div>
+
+      <div class="contentcard">
+        <h3 class="headingmargin">Barizta Restaurent</h3>
+        <h5 class="headingmargin">&#9733 4.3.30-35 mins<h5>
+            <p style="margin-top: -20px;">South Indian, Chinese, Kerala,...</br>
+Bypass Road</p>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <div class="maincontainer2">
+
+        <div class="gradient-overlay"></div>
+        <div class="text-bottom1">₹131 OFF ABOVE ₹449 </div>
+
+      </div>
+
+      <div class="contentcard">
+        <h3 class="headingmargin">Mathbaks Arabian Majlis</h3>
+        <h5 class="headingmargin">&#9733 4.4.15-20 mins<h5>
+            <p style="margin-top: -20px;">North Indian, Chinese</br>
+Perinthalmanna Jubilee Bypass</p>
+      </div>
+    </div>
+
+
+
+    <div class="card">
+      <div class="maincontainer3">
+
+        <div class="gradient-overlay"></div>
+        <div class="text-bottom1">₹131 OFF ABOVE ₹349 </div>
+
+      </div>
+
+      <div class="contentcard">
+        <h3 class="headingmargin">Ajmeer Hotel</h3>
+        <h5 class="headingmargin">&#9733 4.2.30-35 mins<h5>
+            <p style="margin-top: -20px;">South Indian, Chinese,Kerala</br>
+Angadipuram</p>
+      </div>
+    </div>
+  </div>
+
+<h3 style="margin-top: 80px;"><b>Restaurents with online food delivery in Malappuram</b></h3>
+<div>
+
+<button class="filterbtn">Filter &#128241;</button>
+<button class="sortbtn">Sort By &#11167;</button>
+<button class="fastbtn">Fast Delivery</button>
+<button class="newbtn">New on Swiggy</button>
+<button class="ratingbtn">Ratings 4.0+</button>
+<button class="purebtn">Pure Veg</button>
+<button class="offerbtn">Offers</button>
+<button class="rsbtn">Rs.300-Rs.600</button>
+<button class="lessbtn">Less than Rs.300</button>
+
+
+</div>
+
+<div class="parentcard1">
+    <div class="card">
+      <div class="maincontainer4">
+
+        <div class="gradient-overlay"></div>
+        <div class="text-bottom1">ITEMS AT ₹79</div>
+
+      </div>
+
+      <div class="contentcard">
+        <h3 class="headingmargin">EC FOOD PRODUCTS</h3>
+        <h5 class="headingmargin">&#9733 4.1.10-15 mins<h5>
+            <p style="margin-top: -20px;">Indian Snacks<br/>
+              Perintalmanna</p>
+      </div>
+    </div>
+
+    
+    <div class="card">
+      <div class="maincontainer1">
+
+        <div class="gradient-overlay"></div>
+        <div class="text-bottom1">ITEMS AT ₹169</div>
+
+      </div>
+
+      <div class="contentcard">
+        <h3 class="headingmargin">Barizta Restaurent</h3>
+        <h5 class="headingmargin">&#9733 4.3.30-35 mins<h5>
+            <p style="margin-top: -20px;">South Indian, Chinese, Kerala,...</br>
+Bypass Road</p>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <div class="maincontainer5">
+
+        <div class="gradient-overlay"></div>
+        <div class="text-bottom1">ITEMS AT ₹100 </div>
+
+      </div>
+
+      <div class="contentcard">
+        <h3 class="headingmargin">Priya Palada</h3>
+        <h5 class="headingmargin">&#9733 4.4.10-15 mins<h5>
+            <p style="margin-top: -20px;">Kerala,South Indian</br>
+Perinthalmanna</p>
+      </div>
+    </div>
+
+
+
+    <div class="card">
+      <div class="maincontainer6">
+
+        <div class="gradient-overlay"></div>
+        <div class="text-bottom1">₹65 OFF ABOVE ₹299 </div>
+
+      </div>
+
+      <div class="contentcard">
+        <h3 class="headingmargin">FALOODA UNITED</h3>
+        <h5 class="headingmargin">&#9733 4.2.20-25 mins<h5>
+            <p style="margin-top: -20px;">Beverages, Fast Food</br>
+Vavas Mall</p>
+      </div>
+    </div>
+  </div>
+
+
+
+  </div>
+
+
+</body>
+
+</html>
